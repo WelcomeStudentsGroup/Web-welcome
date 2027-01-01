@@ -32,6 +32,6 @@
     "@astrojs/check": "^0.9.10",
     "node-html-parser": "^9.0.6",
     "subset-font": "^2.9.0",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   }
 }
